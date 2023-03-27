@@ -30,6 +30,10 @@ lptorch.quant.fp_format(8,7) # bf16
 >`CLASS` lptorch.quant.custom_fp_format(_man_)
 <br/><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`man` is list of mantissa  
+<br/>Each element of `man` means number of valid bits and position of element means digit.  
+If you want to use 8-bit sign and magnitude format, `man` is [7,6,5,4,3,2,1,0].
+![Appendix](https://user-images.githubusercontent.com/51154256/227873529-27432bae-3519-4f04-82d8-f9b6fffb7da2.jpg)
+
 
 ```
 lptorch.quant.custom_fp_format([4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,2,1,0]) # FP8 (4-bit exp, 3-bit man)
